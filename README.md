@@ -7,7 +7,7 @@ My interests include software, applied AI, dev tricks, and building in digits.
 **📚 [FolioEcho](https://github.com/StavrosKa/folioecho)**\
 A cultural discovery and catalogue intelligence prototype for independent bookshops. Built with Astro, TypeScript, React and React Flow.
 
-**🎯 [pose-pointer-kit](https://github.com/StavrosKa/pose-pointer-kit)**\
+**🎯 [Pose-pointer-kit](https://github.com/StavrosKa/pose-pointer-kit)**\
 Browser pose tracking as game input: a webcam or mouse behind one interface, dwell selection, and a privacy-first, fully on-device pipeline. Built with TypeScript, Vite and MediaPipe.
 
 **🩺 [Paidiatriko](https://github.com/StavrosKa/Paidiatriko)**\
