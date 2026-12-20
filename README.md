@@ -4,7 +4,7 @@ My interests include software, applied AI, dev tricks, and building in digits.
 
 ### Selected Pins
 
-**🥷 [ronin-wind](https://github.com/StavrosKa/ronin-wind)**\
+**🥷 [Ronin-wind](https://github.com/StavrosKa/ronin-wind)**\
 A rigged, animated 3D samurai rendered live as a monochrome sumi-e ink painting. Built with Three.js, Blender and Vite.
 
 **📚 [FolioEcho](https://github.com/StavrosKa/folioecho)**\
