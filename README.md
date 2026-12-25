@@ -10,7 +10,7 @@ A rigged, animated 3D samurai rendered live as a monochrome sumi-e ink painting.
 **📚 [FolioEcho](https://github.com/StavrosKa/folioecho)**\
 A cultural discovery and catalogue intelligence prototype for independent bookshops. Built with Astro, TypeScript, React and React Flow.
 
-**🎯 [Pose-pointer-kit](https://github.com/StavrosKa/pose-pointer-kit)** · [live demo](https://stavroska.github.io/pose-pointer-kit/)\
+**🎯 [Pose-pointer-kit](https://github.com/StavrosKa/pose-pointer-kit)**\
 Browser pose tracking as game input: a webcam or mouse behind one interface, dwell selection, and a privacy-first, fully on-device pipeline. Built with TypeScript, Vite and MediaPipe.
 
 **🩺 [Paidiatriko](https://github.com/StavrosKa/Paidiatriko)**\
